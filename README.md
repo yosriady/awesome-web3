@@ -57,6 +57,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Cookie3](https://www.cookie3.co/): Your gateway to MarketingFi.
 - [Dune](https://dune.com/): Query, visualize, share and export data across 15+ blockchains.
 - [Nansen](https://www.nansen.ai/): Onchain Analytics Platform designed for investors.
+- [AutoCat](https://autocatsol.com/): Free browser-based Solana analytics desk with a 3-second rug check, bundle and sniper X-ray, dev-exit tracking, and whale cluster maps; no wallet or sign-up.
 
 ## Calculators 🧮
 
