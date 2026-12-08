@@ -87,6 +87,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Coinshift](https://coinshift.xyz/)
 - [Headquarters](https://hq.xyz/)
 - [Request.finance](https://www.request.finance/)
+- [IMBA Wallet](https://imbawallet.com/) - Multi-chain crypto wallet (USDT/TON/BTC) & B2B Ed25519 API/MCP for instant virtual Visa/Mastercard cards, travel eSIMs, and gift cards
 
 ## Monitoring 🔔
 - [Tenderly](https://tenderly.co)
