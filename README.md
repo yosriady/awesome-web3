@@ -76,6 +76,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 
 ## Developer Tools 🛠️
 
+- [x402.fored.id](https://x402.fored.id/) - 366 live HTTP 402 (`x402` v2, Base Mainnet USDC) pay-per-call DevSecOps, DNS/TLS, GitHub & SEO APIs with Streamable HTTP MCP (`https://x402.fored.id/mcp`) and free 10s web audit at [fored.id/audit](https://fored.id/audit).
 - [Builder Codes](https://formo.so/tools/builder-codes): Encode, decode, and validate ERC-8021 builder codes for onchain transaction attribution.
 - [Wei Converter](https://formo.so/tools/wei-converter): Convert between Wei, Gwei, and ETH without manual calculations.
 - [Address Checksum](https://formo.so/tools/address-checksum): Validate and convert Ethereum and EVM addresses to EIP-55 checksum format.
