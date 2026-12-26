@@ -81,6 +81,8 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Address Checksum](https://formo.so/tools/address-checksum): Validate and convert Ethereum and EVM addresses to EIP-55 checksum format.
 - [Sign-In with Ethereum](https://formo.so/tools/sign-in-with-ethereum): Create and inspect EIP-4361 SIWE messages for wallet-based authentication.
 - [Calldata Decoder](https://formo.so/tools/calldata-decoder): Decode Ethereum and EVM transaction calldata into readable function calls, selectors, and parameters.
+- [TxGuard](https://github.com/idioma/txguard): Open-source (MIT) pre-sign EVM & Solana transaction simulation, token honeypot detection, and EIP-712/ERC-4337/EIP-7702 signature firewall via REST, MCP, and A2A.
+- [SwapRail](https://github.com/idioma/swaprail): Open-source (MIT) non-custodial best-price EVM token swap quote and unsigned calldata router across 10 chains via REST and MCP.
 
 ## Payroll 💰
 
