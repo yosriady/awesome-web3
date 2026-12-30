@@ -87,6 +87,7 @@ Contributions are most welcome. Categories are also open to suggestions!
 - [Coinshift](https://coinshift.xyz/)
 - [Headquarters](https://hq.xyz/)
 - [Request.finance](https://www.request.finance/)
+- [Otter Ledger](https://otter-books-app.apps.grok.bot): Reconciles multi-chain USDC/USDT payments against freelancer invoices; ledger data is stored locally in IndexedDB and not uploaded to our servers, while on-chain sync and fiat rate lookups connect to third-party RPC and price APIs. Free (Demo Sandbox + 3 formal invoices); Pro Lifetime 5.99 USDC on Base.
 
 ## Monitoring 🔔
 - [Tenderly](https://tenderly.co)
